@@ -1,0 +1,57 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:if condition="{direction} == 'ltr'">
+    <f:then><f:variable name="trackClass" value="xmas-animation-track--ltr" /></f:then>
+    <f:else><f:variable name="trackClass" value="xmas-animation-track--rtl" /></f:else>
+</f:if>
+<div class="xmas-animation-track {trackClass}" aria-hidden="true">
+    <div class="xmas-cartoon-bounce">
+        <div class="xmas-magic-dust xmas-magic-dust--1"></div>
+        <div class="xmas-magic-dust xmas-magic-dust--2"></div>
+        <div class="xmas-magic-dust xmas-magic-dust--3"></div>
+
+        <svg class="xmas-santa-svg" viewBox="0 0 750 300" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <!-- Detailed Reindeer -->
+            <g id="xmas-reindeer">
+                <rect x="70" y="210" width="10" height="30" fill="#5D2E0C" rx="2" />
+                <rect x="100" y="210" width="10" height="30" fill="#5D2E0C" rx="2" />
+                <ellipse cx="100" cy="180" rx="55" ry="35" fill="#8B4513" />
+                <ellipse cx="100" cy="175" rx="40" ry="25" fill="#A0522D" />
+                <path d="M60 170 Q 50 140, 60 120" stroke="#8B4513" stroke-width="25" stroke-linecap="round" />
+                <circle cx="55" cy="120" r="28" fill="#8B4513" />
+                <circle cx="35" cy="125" r="10" fill="#ef4444" />
+                <circle cx="45" cy="115" r="4" fill="#ffffff" />
+                <path d="M50 100 C 40 80, 20 80, 10 90 M 50 100 C 60 70, 80 70, 95 85" stroke="#5D2E0C" stroke-width="6" fill="none" stroke-linecap="round" />
+            </g>
+
+            <path d="M100 160 Q 220 160, 320 165" stroke="#FCD34D" fill="none" stroke-width="4" stroke-dasharray="10,5" />
+
+            <!-- Grand Sleigh -->
+            <g id="xmas-sleigh">
+                <path d="M300 240 Q 480 280, 650 240" fill="none" stroke="#FCD34D" stroke-width="12" stroke-linecap="round" />
+                <path d="M350 180 C 350 260, 730 280, 740 180 L 740 130 Q 700 110, 650 130 Z" fill="#b91c1c" />
+                <path d="M350 180 Q 550 205, 740 180" fill="none" stroke="#FCD34D" stroke-width="4" />
+                <rect x="520" y="80" width="45" height="45" fill="#16a34a" rx="4" />
+                <rect x="570" y="100" width="40" height="40" fill="#eab308" rx="4" />
+            </g>
+
+            <!-- Santa -->
+            <g id="xmas-santa">
+                <circle cx="430" cy="150" r="45" fill="#ef4444" />
+                <rect x="420" y="170" width="20" height="30" fill="#111827" />
+                <rect x="415" y="175" width="30" height="15" fill="#FCD34D" rx="2" />
+                <circle cx="430" cy="115" r="30" fill="#ffdbac" />
+                <path d="M395 120 C 395 170, 465 170, 465 120 C 465 100, 395 100, 395 120" fill="#ffffff" />
+                <circle cx="430" cy="120" r="5" fill="#e2a78f" />
+                <circle cx="420" cy="110" r="3" fill="#111827" />
+                <circle cx="440" cy="110" r="3" fill="#111827" />
+                <path d="M400 95 L 430 40 L 460 95 Z" fill="#ef4444" />
+                <rect x="400" y="88" width="60" height="12" fill="#ffffff" rx="6" />
+                <circle cx="430" cy="40" r="10" fill="#ffffff" />
+                <g class="xmas-santa-arm">
+                    <circle cx="380" cy="130" r="14" fill="#ffffff" />
+                </g>
+            </g>
+        </svg>
+    </div>
+</div>
+</html>

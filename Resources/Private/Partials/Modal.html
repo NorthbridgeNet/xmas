@@ -1,0 +1,31 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<div id="xmasModal"
+     class="xmas-modal-overlay"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="xmas-modal-title"
+     aria-describedby="xmas-modal-desc"
+     hidden>
+    <div class="xmas-modal-card">
+        <button type="button"
+                class="xmas-modal-close"
+                data-xmas-close="true"
+                aria-label="{f:translate(key: 'LLL:EXT:xmas/Resources/Private/Language/locallang.xlf:modal.close', default: 'Close holiday modal')}">
+            &times;
+        </button>
+        <div class="xmas-modal-icon" aria-hidden="true">🎁</div>
+        <h2 id="xmas-modal-title" class="xmas-modal-title">
+            <f:if condition="{settings.modalTitle}">
+                <f:then>{settings.modalTitle}</f:then>
+                <f:else>Special Xmas Offer!</f:else>
+            </f:if>
+        </h2>
+        <p id="xmas-modal-desc" class="xmas-modal-message">
+            {settings.modalMessage}
+        </p>
+        <button type="button" class="xmas-btn xmas-btn-primary" data-xmas-close="true">
+            <f:translate key="LLL:EXT:xmas/Resources/Private/Language/locallang.xlf:modal.cta" default="Merry Christmas!" />
+        </button>
+    </div>
+</div>
+</html>

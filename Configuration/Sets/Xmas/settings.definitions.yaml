@@ -1,0 +1,80 @@
+categories:
+  plugin.tx_xmas:
+    label: 'Xmas Holiday Animations'
+
+settings:
+  plugin.tx_xmas.settings.animationType:
+    label: 'Animation Preset'
+    description: 'Choose the holiday effect to display on the frontend.'
+    category: plugin.tx_xmas
+    type: string
+    default: 'snowWavingSanta'
+    enum:
+      snowOnly: 'Only Snow'
+      snowSantaRightToLeft: 'Snow + Santa Sleigh (Right to Left)'
+      snowSantaLeftToRight: 'Snow + Santa Sleigh (Left to Right)'
+      snowWavingSanta: 'Snow + Waving Santa (Left Side)'
+      snowFestiveIcons: 'Snow + Festive Icons (Star, Music, Tree, Snow Star, Bell)'
+  plugin.tx_xmas.settings.themeMode:
+    label: 'Theme Mode'
+    description: 'Light or dark visual style.'
+    category: plugin.tx_xmas
+    type: string
+    default: 'light'
+    enum:
+      light: 'Light'
+      dark: 'Dark'
+  plugin.tx_xmas.settings.enableModal:
+    label: 'Enable Modal Box'
+    description: 'Show the holiday greeting modal popup.'
+    category: plugin.tx_xmas
+    type: bool
+    default: false
+  plugin.tx_xmas.settings.modalTitle:
+    label: 'Modal Title'
+    description: 'Heading displayed inside the holiday modal.'
+    category: plugin.tx_xmas
+    type: string
+    default: 'Special Xmas Offer!'
+  plugin.tx_xmas.settings.modalMessage:
+    label: 'Modal Message'
+    description: 'Custom message displayed inside the holiday modal.'
+    category: plugin.tx_xmas
+    type: string
+    default: 'Merry Christmas!'
+  plugin.tx_xmas.settings.showOnAllPages:
+    label: 'Show On All Pages'
+    description: 'Display animation on all pages instead of only the root page.'
+    category: plugin.tx_xmas
+    type: bool
+    default: false
+  plugin.tx_xmas.settings.iconStarColor:
+    label: '[Festive Icons Only] Big Star Color'
+    description: 'Only applies when "Snow + Festive Icons" animation is selected.'
+    category: plugin.tx_xmas
+    type: color
+    default: '#fbbf24'
+  plugin.tx_xmas.settings.iconMusicColor:
+    label: '[Festive Icons Only] Music Icon Color'
+    description: 'Only applies when "Snow + Festive Icons" animation is selected.'
+    category: plugin.tx_xmas
+    type: color
+    default: '#ef4444'
+  plugin.tx_xmas.settings.iconTreeColor:
+    label: '[Festive Icons Only] Christmas Tree Color'
+    description: 'Only applies when "Snow + Festive Icons" animation is selected.'
+    category: plugin.tx_xmas
+    type: color
+    default: '#16a34a'
+  plugin.tx_xmas.settings.iconSnowStarColor:
+    label: '[Festive Icons Only] Big Snow Star Color'
+    description: 'Only applies when "Snow + Festive Icons" animation is selected.'
+    category: plugin.tx_xmas
+    type: color
+    default: '#38bdf8'
+  plugin.tx_xmas.settings.iconBellColor:
+    label: '[Festive Icons Only] Bell Icon Color'
+    description: 'Only applies when "Snow + Festive Icons" animation is selected.'
+    category: plugin.tx_xmas
+    type: color
+    default: '#f59e0b'

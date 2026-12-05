@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="EXT:xmas/Resources/Private/Language/locallang.xlf" date="2026-12-05T10:00:00Z" product-name="xmas">
+        <header/>
+        <body>
+            <trans-unit id="modal.close" resname="modal.close">
+                <source>Close holiday modal</source>
+            </trans-unit>
+            <trans-unit id="modal.cta" resname="modal.cta">
+                <source>Merry Christmas!</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,36 @@
+plugin.tx_xmas {
+    settings {
+        # cat=plugin.tx_xmas/config/01; type=options[Only Snow=snowOnly, Snow + Santa Sleigh (Right to Left)=snowSantaRightToLeft, Snow + Santa Sleigh (Left to Right)=snowSantaLeftToRight, Snow + Waving Santa (Left Side)=snowWavingSanta, Snow + Festive Icons (Star / Music / Tree / Snow Star / Bell)=snowFestiveIcons]; label=Animation Preset: Choose the holiday effect to display
+        animationType = snowWavingSanta
+
+        # cat=plugin.tx_xmas/config/02; type=options[Light=light, Dark=dark]; label=Theme Mode: Light or dark visual style
+        themeMode = light
+
+        # cat=plugin.tx_xmas/config/03; type=boolean; label=Enable Modal Box: Show the holiday greeting modal popup
+        enableModal = 0
+
+        # cat=plugin.tx_xmas/config/04; type=string; label=Modal Title: Heading displayed inside the holiday modal
+        modalTitle = Special Xmas Offer!
+
+        # cat=plugin.tx_xmas/config/05; type=string; label=Modal Message: Custom message displayed inside the holiday modal
+        modalMessage = Merry Christmas!
+
+        # cat=plugin.tx_xmas/config/06; type=boolean; label=Show On All Pages: Display animation on all pages instead of only the root page
+        showOnAllPages = 0
+
+        # cat=plugin.tx_xmas/config/07; type=color; label=[Festive Icons Only] Big Star Color: Only applies when "Snow + Festive Icons" animation is selected
+        iconStarColor = #fbbf24
+
+        # cat=plugin.tx_xmas/config/08; type=color; label=[Festive Icons Only] Music Icon Color: Only applies when "Snow + Festive Icons" animation is selected
+        iconMusicColor = #ef4444
+
+        # cat=plugin.tx_xmas/config/09; type=color; label=[Festive Icons Only] Christmas Tree Color: Only applies when "Snow + Festive Icons" animation is selected
+        iconTreeColor = #16a34a
+
+        # cat=plugin.tx_xmas/config/10; type=color; label=[Festive Icons Only] Big Snow Star Color: Only applies when "Snow + Festive Icons" animation is selected
+        iconSnowStarColor = #38bdf8
+
+        # cat=plugin.tx_xmas/config/11; type=color; label=[Festive Icons Only] Bell Icon Color: Only applies when "Snow + Festive Icons" animation is selected
+        iconBellColor = #f59e0b
+    }
+}

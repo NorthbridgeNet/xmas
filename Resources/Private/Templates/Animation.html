@@ -1,0 +1,46 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+
+<f:section name="Main">
+    <f:asset.css identifier="xmas" href="EXT:xmas/Resources/Public/Css/xmas.css" />
+    <f:asset.script identifier="xmas" src="EXT:xmas/Resources/Public/JavaScript/xmas.js" />
+
+    <f:comment>Presets that include falling snow (update condition when adding snow-free presets)</f:comment>
+    <f:variable name="enableSnow" value="1" />
+
+    <div id="xmas-wrap"
+         class="xmas-wrap xmas-theme-{settings.themeMode}"
+         data-theme="{settings.themeMode}"
+         data-animation="{settings.animationType}"
+         data-enable-snow="{enableSnow}"
+         data-enable-modal="{settings.enableModal}"
+         data-star-color="{settings.iconStarColor}"
+         data-music-color="{settings.iconMusicColor}"
+         data-tree-color="{settings.iconTreeColor}"
+         data-snow-star-color="{settings.iconSnowStarColor}"
+         data-bell-color="{settings.iconBellColor}">
+
+        <f:switch expression="{settings.animationType}">
+            <f:case value="snowOnly">
+                <f:comment>Snowfall only — handled by xmas.js when data-enable-snow="1"</f:comment>
+            </f:case>
+            <f:case value="snowSantaLeftToRight">
+                <f:render partial="Animations/SantaSleigh" arguments="{settings: settings, direction: 'ltr'}" />
+            </f:case>
+            <f:case value="snowSantaRightToLeft">
+                <f:render partial="Animations/SantaSleigh" arguments="{settings: settings, direction: 'rtl'}" />
+            </f:case>
+            <f:case value="snowFestiveIcons">
+                <f:render partial="Animations/FestiveIcons" arguments="{_all}" />
+            </f:case>
+            <f:defaultCase>
+                <f:render partial="Animations/WavingSanta" arguments="{_all}" />
+            </f:defaultCase>
+        </f:switch>
+
+        <f:if condition="{settings.enableModal}">
+            <f:render partial="Modal" arguments="{_all}" />
+        </f:if>
+    </div>
+</f:section>
+</html>

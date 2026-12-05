@@ -1,0 +1,27 @@
+["{$plugin.tx_xmas.settings.showOnAllPages}" == "1" || "{$plugin.tx_xmas.settings.showOnAllPages}" == "true" || (site("rootPageId") > 0 && page["uid"] == site("rootPageId"))]
+    page.footerData.99 = FLUIDTEMPLATE
+    page.footerData.99 {
+        templateName = Animation
+        templateRootPaths {
+            10 = EXT:xmas/Resources/Private/Templates/
+        }
+        partialRootPaths {
+            10 = EXT:xmas/Resources/Private/Partials/
+        }
+        layoutRootPaths {
+            10 = EXT:xmas/Resources/Private/Layouts/
+        }
+        settings {
+            animationType = {$plugin.tx_xmas.settings.animationType}
+            themeMode = {$plugin.tx_xmas.settings.themeMode}
+            enableModal = {$plugin.tx_xmas.settings.enableModal}
+            modalTitle = {$plugin.tx_xmas.settings.modalTitle}
+            modalMessage = {$plugin.tx_xmas.settings.modalMessage}
+            iconStarColor = {$plugin.tx_xmas.settings.iconStarColor}
+            iconMusicColor = {$plugin.tx_xmas.settings.iconMusicColor}
+            iconTreeColor = {$plugin.tx_xmas.settings.iconTreeColor}
+            iconSnowStarColor = {$plugin.tx_xmas.settings.iconSnowStarColor}
+            iconBellColor = {$plugin.tx_xmas.settings.iconBellColor}
+        }
+    }
+[end]

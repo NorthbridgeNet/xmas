@@ -1,0 +1,16 @@
+{
+    "name": "northbridgenet/xmas",
+    "type": "typo3-cms-extension",
+    "description": "Festive Christmas animations, falling snow, and holiday modal for TYPO3 v12/v13/v14",
+    "license": ["GPL-2.0-or-later"],
+    "keywords": ["TYPO3 CMS", "xmas", "christmas", "animation", "snow"],
+    "require": {
+        "typo3/cms-core": "^12.4 || ^13.4 || ^14.0",
+        "typo3/cms-fluid": "^12.4 || ^13.4 || ^14.0"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "xmas"
+        }
+    }
+}
