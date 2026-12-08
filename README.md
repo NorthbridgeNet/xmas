@@ -54,4 +54,4 @@ Customize via **Site Settings** (v13/v14) or **Constant Editor** (`PLUGIN.TX_XMA
 - **TYPO3 Compatibility**: `^12.4 || ^13.4 || ^14.0` (`12.4.0-14.9.99`)
 - **Extension Key**: `xmas`
 - **Author**: Team NorthbridgeNet (`NorthbridgeNet`)
-- **TypoScript Hook**: Renders via `page.footerData.99`. If your site already uses index `99`, move it to another index in your sitepackage TypoScript. Templates, partials, and layouts can be overridden in your sitepackage via `page.footerData.99.templateRootPaths.20`, `partialRootPaths.20`, and `layoutRootPaths.20`.
+- **TypoScript Hook**: Renders via `page.footerData.99`. If your site already uses index `99`, move it to another index in your sitepackage TypoScript. Templates, partials, and layouts can be overridden in your sitepackage via `page.footerData.99.templateRootPaths.20`, `partialRootPaths.20`, and `layoutRootPaths.20`
